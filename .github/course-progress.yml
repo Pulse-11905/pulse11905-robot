@@ -39,7 +39,7 @@ delivered:
   src/main/java/frc/robot/subsystems/drive/ModuleIO.java: edd699cd519aeb0cb22391fc75335571c87fd7ca
   src/main/java/frc/robot/subsystems/drive/ModuleIOTalonFX.java: 322b5a755a7dd4a97b5290a08aca382af9bce30f
   src/main/java/frc/robot/subsystems/drive/PhoenixOdometryThread.java: b0e49ed7d6c46255de06b7b4f8b57d6fdefe1760
-  src/main/java/frc/robot/subsystems/indexer/Indexer.java: 7cf4dd103efe437f395ede3b90a12f0c2b96ca98
+  src/main/java/frc/robot/subsystems/indexer/Indexer.java: af306b3493e3e8d546fa707be21785de41773dcc
   src/main/java/frc/robot/subsystems/indexer/IndexerConstants.java: 7356c932ed0d42177068f66302ff92c516244d66
   src/main/java/frc/robot/util/PhoenixUtil.java: 1f37d6207d0782b2382c2857e62e4e9658fc2c00
   src/test/java/frc/robot/RobotSpecTest.java: 6c1546088999b3186ccf0174adafb35e60fd0d98
