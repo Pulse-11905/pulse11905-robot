@@ -9,20 +9,20 @@ delivered:
   .gitignore: dae6c106d1c9231684b4f3377b851521c1f3ba46
   .wpilib/wpilib_preferences.json: fb21c9bca9779f8994452f8d8d495f27fe5d7393
   AdvantageKit-License.md: b1867bc7275e21aca35cf8f7862fa7f4be02d8f8
-  README.md: 8611256cf1e884ec4efa333ef82b344534ad43f3
+  README.md: 5dd91f46db182dec818f1247281b9040ad8dd78d
   assets/Robot_CourseBot/config.json: 125a411250723e07d070c55b75bb7387e97488f6
   assets/Robot_CourseBot/model.glb: 3db1aac128b96dd79d5b2150a17698c891488cfc
   assets/Robot_CourseBot/model_0.glb: d9e8e54529017d3959961f72912674d90ad3e3ae
   assets/Robot_CourseBot/model_1.glb: 1b6fe75ac67a1226c5a9195b1a0a7a75e73b29c5
   assets/Robot_CourseBot/model_2.glb: 39c1995ce0d96b8cedfb3509ee1909ff903611f6
-  build.gradle: 76741eeea5fcfca3a514279b4c54487c599055ab
+  build.gradle: f7c2db721d84459b7b541d8188d78799e1e78980
   gradle/wrapper/gradle-wrapper.jar: d997cfc60f4cff0e7451d19d49a82fa986695d07
   gradle/wrapper/gradle-wrapper.properties: 42bb5ac9780bd13d0a994c68025a2b6137834dd3
   gradlew: 739907dfd15937f032b5a46390e9d63709e87f7a
   gradlew.bat: c4bdd3ab8e3ccd2ac3a2bc0db0f856f16b79ef39
   scripts/check-setup.ps1: a2674cb8a9038b391faa64771583bb425f26d9eb
   scripts/check-setup.sh: 1a9d679144d6c22a53e2c06d7799b4ebc1ae4d1b
-  scripts/setup-advantagescope.cmd: 1a5e8cd3bf5f3d565606bcea8ca4d533b81a66ac
+  scripts/setup-advantagescope.cmd: eb4d48110ae4c6c33a66b8526068c34b663455df
   settings.gradle: a68f9178a8e50c202c3cf59f1335e7b33891b521
   src/main/java/frc/robot/Constants.java: 76f438a3a0d4b9a74efe72bb51473e7757f050d2
   src/main/java/frc/robot/CourseHooks.java: 4ab942a61e38632f0cf3a55c5adf80190f2f3fec
